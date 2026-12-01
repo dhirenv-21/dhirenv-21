@@ -9,6 +9,8 @@
 ![CGPA](https://img.shields.io/badge/First_Year_CGPA-8.63%2F10-7C3AED?style=flat-square)
 ![Location](https://img.shields.io/badge/Hyderabad-Telangana-4F46E5?style=flat-square)
 
+<a href="https://dhirenv-21.github.io/"><img alt="Visit my portfolio website: dhirenv-21.github.io" src="https://img.shields.io/badge/%E2%96%B6%20Visit%20my%20portfolio-dhirenv--21.github.io-FF2E88?style=for-the-badge&labelColor=1A0B2E" height="38" /></a>
+
 [![Portfolio](https://img.shields.io/badge/Project_Portfolio-6D28D9?style=for-the-badge&logo=github&logoColor=white)](#featured-projects)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge)](https://www.linkedin.com/in/dhiren-vasudeva/)
 [![Email](https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhiren2125@gmail.com)
