@@ -253,29 +253,9 @@ These completed simulations covered exploratory data analysis, predictive modeli
 
 <div align="center">
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=dhirenv-21&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&border_radius=12)](https://github.com/dhirenv-21)
-
 [![GitHub streak](https://streak-stats.demolab.com?user=dhirenv-21&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E)](https://github.com/dhirenv-21)
 
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dhirenv-21&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&border_radius=12)](https://github.com/dhirenv-21?tab=repositories)
-
 </div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-
-[![GitHub trophies](https://github-profile-trophy.vercel.app/?username=dhirenv-21&theme=discord&no-frame=true&no-bg=true&margin-w=12&column=4)](https://github.com/dhirenv-21)
-
-</div>
-
----
-
-## Contribution Activity
-
-[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=dhirenv-21&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C4B5FD&area=true&area_color=6D28D9&hide_border=true)](https://github.com/dhirenv-21)
 
 ---
 
