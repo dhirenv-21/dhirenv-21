@@ -11,7 +11,7 @@
 
 <a href="https://dhirenv-21.github.io/"><img alt="Visit my portfolio website: dhirenv-21.github.io" src="https://img.shields.io/badge/%E2%96%B6%20Visit%20my%20portfolio-dhirenv--21.github.io-FF2E88?style=for-the-badge&labelColor=1A0B2E" height="38" /></a>
 
-[![Portfolio](https://img.shields.io/badge/Project_Portfolio-6D28D9?style=for-the-badge&logo=github&logoColor=white)](#featured-projects)
+[![Featured projects](https://img.shields.io/badge/Featured_Projects-6D28D9?style=for-the-badge&logo=github&logoColor=white)](#featured-projects)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge)](https://www.linkedin.com/in/dhiren-vasudeva/)
 [![Email](https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhiren2125@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dhirenv-21)
@@ -82,8 +82,10 @@ Git · GitHub · Linux · VS Code · Postman · Jupyter Notebook · MATLAB/Simul
 
 ## Featured Projects
 
+> Screenshots, prototype photos and links for every project are on my portfolio website: **[dhirenv-21.github.io](https://dhirenv-21.github.io/)**
+
 <details open>
-<summary><strong>Quantum Nexus | AI-Powered Quantum Communication Security Platform</strong></summary>
+<summary><strong>Aristella | AI-Powered Quantum Communication Security Platform</strong> · RIT Quantathon 2026 winner</summary>
 
 A platform combining quantum key distribution, post-quantum cryptography, and AI-driven threat detection.
 
@@ -94,7 +96,7 @@ A platform combining quantum key distribution, post-quantum cryptography, and AI
 | Performance | QBER evaluation and continuous security insights; latency benchmarks not reported |
 | Security | BB84 QKD, Kyber/Dilithium post-quantum cryptography, threat detection |
 | Impact | Supports simulation and inspection of quantum communication threats |
-| Repository | [Browse my repositories](https://github.com/dhirenv-21?tab=repositories) |
+| Repository | [aristella](https://github.com/dhirenv-21/aristella) |
 
 Built the digital twin to examine attack scenarios and surface their effect on communication security. The platform connects simulation and security analysis with a full-stack interface.
 
@@ -141,7 +143,7 @@ Integrated the detection pipeline with servo-driven pan tracking, radar-style vi
 </details>
 
 <details>
-<summary><strong>Cognitive Load Detection | Interaction Behavior Analytics</strong></summary>
+<summary><strong>Zenith: Cognitive Load Detection | Interaction Behavior Analytics</strong></summary>
 
 **January 2026 - April 2026**
 
@@ -157,6 +159,31 @@ A local desktop agent that estimates cognitive load from interaction behavior.
 | Repository | [zenith-cognitive-load](https://github.com/dhirenv-21/zenith-cognitive-load) |
 
 Trained an LSTM classifier on keystroke-dynamics sequences, addressing label-convention and class-imbalance issues. Extracted typing rhythm, cursor motion, click rate, scroll patterns, and idle time within the desktop agent.
+
+</details>
+
+<details>
+<summary><strong>CogniTwin-SDR | Wireless Cyber Defense</strong></summary>
+
+An agentic cognitive digital twin for autonomous wireless cyber defense, with a GNU Radio physical layer, a multi-agent pipeline, and a Streamlit dashboard.
+
+| Dimension | Details |
+| :--- | :--- |
+| Stack | Python, GNU Radio, Streamlit |
+| Repository | [CogniTwin-SDR](https://github.com/dhirenv-21/CogniTwin-SDR) |
+
+</details>
+
+<details>
+<summary><strong>SaveSense | AI Personal Finance Assistant</strong></summary>
+
+An AI-powered personal finance assistant built for students.
+
+| Dimension | Details |
+| :--- | :--- |
+| Stack | JavaScript, Express.js, Firebase, Gemini API |
+| Live demo | [save1sense.netlify.app](https://save1sense.netlify.app/) |
+| Repository | [savesense](https://github.com/dhirenv-21/savesense) |
 
 </details>
 
@@ -191,7 +218,7 @@ Develop research-oriented applications across quantum key distribution, computer
 
 | Recognition | Details |
 | :--- | :--- |
-| **Winner - RIT Quantathon 2026** | First place for **QuantumShield**, a BB84 QKD security auditor; awarded **INR 1,00,000** and an international internship opportunity in Malaysia. |
+| **Winner - RIT Quantathon 2026** | First place for **Aristella**, a BB84 QKD security auditor; awarded **INR 1,00,000** and an international internship opportunity in Malaysia. |
 | **Winner - Anokha Tech Fair** | Won a cash prize against campus-wide entries at Amrita Vishwa Vidyapeetham for an AI and embedded systems build. |
 | **Team Media - Amrita Vishwa Vidyapeetham** | Produced photography, videography, and digital content covering campus technical events. |
 
@@ -215,8 +242,9 @@ These completed simulations covered exploratory data analysis, predictive modeli
 
 ---
 
-## Coding Profiles
+## Portfolio & Code
 
+[![Portfolio website](https://img.shields.io/badge/Portfolio-dhirenv--21.github.io-FF2E88?style=for-the-badge&labelColor=1A0B2E)](https://dhirenv-21.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-Explore_My_Code-6D28D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dhirenv-21?tab=repositories)
 
 ---
@@ -285,7 +313,7 @@ open_to:
 [![Gmail](https://img.shields.io/badge/Gmail-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhiren2125@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge)](https://www.linkedin.com/in/dhiren-vasudeva/)
 [![GitHub](https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dhirenv-21)
-[![Portfolio](https://img.shields.io/badge/Project_Portfolio-6D28D9?style=for-the-badge)](#featured-projects)
+[![Portfolio website](https://img.shields.io/badge/Portfolio_Website-FF2E88?style=for-the-badge)](https://dhirenv-21.github.io/)
 
 **Hyderabad, Telangana · Studying in Coimbatore, Tamil Nadu**
 
